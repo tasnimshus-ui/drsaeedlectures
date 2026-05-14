@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr Saeed Lecture — Anatomy Teaching Courses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0A1628;--navy-m:#122040;--navy-l:#1C3260;--navy-pale:#EEF2F8;--gold:#C9A84C;--white:#fff;--off:#F7F9FC;--muted:#5A6E8C;--border:rgba(10,22,40,0.1)}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--navy);overflow-x:hidden}
+nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem 3rem;position:sticky;top:0;z-index:100;background:rgba(10,22,40,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,0.15)}
+.nl{display:flex;align-items:center;gap:.85rem;text-decoration:none}
+.nl-name{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:500;color:#fff;line-height:1.1}
+.nl-sub{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:.12rem}
+.nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+.nav-links a{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.52);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.ncta{background:var(--gold)!important;color:var(--navy)!important;padding:.5rem 1.2rem;font-weight:500}
+.hamburger{display:none;background:none;border:none;cursor:pointer;color:#fff;font-size:1.3rem}
+.hero{background:var(--navy);min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:6rem 3rem 5rem;gap:4rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.04) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+.hglow{position:absolute;right:0;top:50%;transform:translateY(-50%);width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(28,50,96,.85) 0%,transparent 70%);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:1.5rem}
+.eyebrow::before{content:'';width:24px;height:1px;background:var(--gold)}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,5vw,4.8rem);font-weight:700;line-height:1.05;color:#fff;margin-bottom:1.5rem}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{font-size:1.05rem;line-height:1.85;color:rgba(255,255,255,.52);font-weight:300;max-width:460px;margin-bottom:2.5rem}
+.hbtns{display:flex;gap:.85rem;flex-wrap:wrap}
+.bg{background:var(--gold);color:var(--navy);border:none;padding:.95rem 2.2rem;font-family:'DM Sans',sans-serif;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-weight:500;transition:all .2s}
+.bg:hover{background:#b8963e;transform:translateY(-1px)}
+.bo{background:transparent;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.2);padding:.95rem 2.2rem;font-family:'DM Sans',sans-serif;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-weight:400;transition:all .2s}
+.bo:hover{border-color:var(--gold);color:var(--gold)}
+.hstats{display:flex;gap:2.5rem;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.08)}
+.sn{font-family:'Playfair Display',serif;font-size:2rem;font-weight:500;color:var(--gold);line-height:1}
+.sl{font-size:.72rem;color:rgba(255,255,255,.38);margin-top:.3rem;letter-spacing:.06em}
+.hvisual{display:flex;justify-content:center;align-items:center;z-index:1}
+.hcard{background:var(--navy-m);border:1px solid rgba(201,168,76,.2);padding:2.5rem;width:100%;max-width:400px;position:relative}
+.hcard::before{content:'';position:absolute;top:-1px;left:2rem;right:2rem;height:3px;background:linear-gradient(90deg,var(--gold),transparent)}
+.prow{display:flex;align-items:center;gap:1.25rem;margin-bottom:1.5rem}
+.pavatar{width:70px;height:70px;border-radius:50%;background:var(--navy-l);border:2px solid rgba(201,168,76,.3);flex-shrink:0;overflow:hidden}
+.pname{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:500;color:#fff}
+.ptitle{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.pbadge{font-size:.65rem;color:rgba(255,255,255,.38)}
+.clist{display:flex;flex-direction:column;gap:.6rem}
+.ci{display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);transition:border-color .2s}
+.ci:hover{border-color:rgba(201,168,76,.28)}
+.cil{display:flex;align-items:center;gap:.75rem}
+.cdot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.cname{font-size:.82rem;color:rgba(255,255,255,.72)}
+.cbadge{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(201,168,76,.15);color:var(--gold);padding:.18rem .5rem}
+.section{padding:5.5rem 3rem}
+.se{display:inline-flex;align-items:center;gap:.6rem;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:1rem}
+.se::before{content:'';width:20px;height:1px;background:var(--gold)}
+.st{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:700;line-height:1.1;color:var(--navy);margin-bottom:1rem}
+.st em{font-style:italic}
+.sb{font-size:1rem;line-height:1.9;color:var(--muted);font-weight:300}
+.twocol{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.rd1{transition-delay:.1s}.rd2{transition-delay:.2s}.rd3{transition-delay:.3s}
+.courses{background:var(--off)}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.cc{background:var(--white);border:1px solid var(--border);padding:2rem;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.cc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.cc:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(10,22,40,.1);border-color:rgba(201,168,76,.3)}
+.cc:hover::after{transform:scaleX(1)}
+.ccn{font-family:'Playfair Display',serif;font-size:3rem;font-weight:700;color:rgba(10,22,40,.05);line-height:1;margin-bottom:1rem}
+.ccicon{width:48px;height:48px;background:var(--navy-pale);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem}
+.cct{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:500;color:var(--navy);margin-bottom:.75rem}
+.ccd{font-size:.85rem;line-height:1.75;color:var(--muted);font-weight:300;margin-bottom:1.5rem}
+.ccm{display:flex;gap:1rem;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ccl{display:inline-flex;align-items:center;gap:.4rem;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);font-weight:500;margin-top:1.25rem;text-decoration:none;transition:color .2s}
+.ccl:hover{color:var(--gold)}
+.ccl::after{content:'→';transition:transform .2s}
+.ccl:hover::after{transform:translateX(4px)}
+.about{background:var(--white)}
+.avw{background:var(--navy);aspect-ratio:4/5;position:relative;overflow:hidden}
+.avw::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(10,22,40,.7) 100%);z-index:1}
+.aq{position:absolute;bottom:2rem;left:2rem;right:2rem;z-index:2;border-left:3px solid var(--gold);padding-left:1rem}
+.aq p{font-family:'Playfair Display',serif;font-size:1.05rem;font-style:italic;color:#fff;line-height:1.6}
+.aq cite{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-top:.5rem;display:block}
+.aac{position:absolute;top:-1.5rem;right:-1.5rem;width:120px;height:120px;border:2px solid rgba(201,168,76,.22);z-index:-1}
+.av{position:relative}
+.creds{display:flex;flex-direction:column;gap:1rem;margin-top:2rem}
+.cred{display:flex;align-items:flex-start;gap:.85rem}
+.cricon{width:36px;height:36px;background:var(--navy-pale);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cred strong{display:block;font-size:.82rem;font-weight:500;color:var(--navy)}
+.cred span{font-size:.78rem;color:var(--muted)}
+.how{background:var(--navy)}
+.srow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem;position:relative}
+.srow::before{content:'';position:absolute;top:28px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,.28),transparent)}
+.sc{text-align:center;padding:1.5rem 1rem}
+.scir{width:56px;height:56px;border-radius:50%;border:1px solid rgba(201,168,76,.32);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem;background:var(--navy-m);position:relative;z-index:1}
+.snum{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:500;color:var(--gold)}
+.stit{font-family:'Playfair Display',serif;font-size:1rem;font-weight:500;color:#fff;margin-bottom:.5rem}
+.sdesc{font-size:.8rem;color:rgba(255,255,255,.38);line-height:1.7;font-weight:300}
+.test{background:var(--off)}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.tc{background:var(--white);border:1px solid var(--border);padding:2rem;position:relative}
+.tc::before{content:'"';font-family:'Playfair Display',serif;font-size:4rem;color:var(--gold);opacity:.18;position:absolute;top:1rem;left:1.5rem;line-height:1}
+.ttxt{font-size:.92rem;line-height:1.8;color:var(--muted);margin-bottom:1.5rem;padding-top:1.5rem;font-weight:300}
+.tau{display:flex;align-items:center;gap:.75rem}
+.tav{width:38px;height:38px;border-radius:50%;background:var(--navy-pale);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:.9rem;font-weight:500;color:var(--navy)}
+.tnm{font-size:.82rem;font-weight:500;color:var(--navy)}
+.trl{font-size:.7rem;color:var(--muted)}
+.stars{color:var(--gold);font-size:.75rem;margin-bottom:.75rem;letter-spacing:2px}
+.pricing{background:var(--white)}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.pc{border:1px solid var(--border);padding:2.5rem 2rem;position:relative;transition:transform .25s,box-shadow .25s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(10,22,40,.08)}
+.pc.feat{background:var(--navy);border-color:var(--gold)}
+.pc.feat::before{content:'Most Popular';position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--navy);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;padding:.25rem .85rem;font-weight:600}
+.ptier{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:1rem}
+.pname{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:500;color:var(--navy);margin-bottom:.5rem}
+.pc.feat .pname{color:#fff}
+.pamt{font-family:'Playfair Display',serif;font-size:3rem;font-weight:700;color:var(--navy);line-height:1}
+.pc.feat .pamt{color:var(--gold)}
+.pper{font-size:.78rem;color:var(--muted);margin-bottom:2rem}
+.pc.feat .pper{color:rgba(255,255,255,.42)}
+.pfeats{display:flex;flex-direction:column;gap:.65rem;margin-bottom:2rem}
+.pf{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted)}
+.pc.feat .pf{color:rgba(255,255,255,.58)}
+.pf::before{content:'✓';color:var(--gold);font-weight:600;font-size:.75rem}
+.bn{background:var(--navy);color:#fff;border:none;padding:.9rem 2rem;width:100%;font-family:'DM Sans',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-weight:500;transition:background .2s}
+.bn:hover{background:var(--navy-l)}
+.bgf{background:var(--gold);color:var(--navy);border:none;padding:.9rem 2rem;width:100%;font-family:'DM Sans',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-weight:500;transition:background .2s}
+.bgf:hover{background:#b8963e}
+
+/* ENQUIRY */
+.enquiry-section{background:var(--navy-m);padding:5.5rem 3rem;position:relative;overflow:hidden}
+.enquiry-section::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.04) 1px,transparent 1px);background-size:55px 55px;pointer-events:none}
+.ei{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;position:relative;z-index:1}
+.eeye{display:inline-flex;align-items:center;gap:.55rem;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:1rem}
+.eeye::before{content:'';width:18px;height:1px;background:var(--gold)}
+.etit{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:700;color:#fff;line-height:1.1;margin-bottom:1rem}
+.etit em{font-style:italic;color:var(--gold)}
+.ebod{font-size:.9rem;line-height:1.85;color:rgba(255,255,255,.4);font-weight:300;margin-bottom:2rem}
+.plbl{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.26);margin-bottom:.7rem;font-weight:500}
+.ptags{display:flex;flex-wrap:wrap;gap:.4rem}
+.ptag{background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.15);color:rgba(255,255,255,.52);font-size:.7rem;padding:.28rem .7rem;cursor:pointer;transition:all .2s;letter-spacing:.04em}
+.ptag:hover,.ptag.sel{background:rgba(201,168,76,.16);border-color:var(--gold);color:var(--gold)}
+.srow2{display:flex;gap:2rem;margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.07)}
+.spn{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:500;color:var(--gold);line-height:1}
+.spl{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.26);margin-top:.2rem}
+.vbw{margin-top:2.5rem}
+.vbl{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.24);margin-bottom:.9rem;font-weight:500}
+.vr{display:flex;align-items:center;gap:.7rem;margin-bottom:.65rem}
+.vrn{font-size:.72rem;color:rgba(255,255,255,.42);min-width:120px}
+.vrbw{flex:1;background:rgba(255,255,255,.06);border-radius:100px;height:4px;overflow:hidden}
+.vrb{height:100%;border-radius:100px;background:var(--gold);transition:width 1s ease}
+.vrp{font-size:.65rem;color:rgba(255,255,255,.26);min-width:28px;text-align:right}
+.efc{background:rgba(255,255,255,.03);border:1px solid rgba(201,168,76,.18);padding:2.5rem;position:relative}
+.efc::before{content:'';position:absolute;top:-1px;left:2rem;right:2rem;height:3px;background:linear-gradient(90deg,var(--gold),transparent)}
+.ftit{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:500;color:#fff;margin-bottom:.4rem}
+.fsub{font-size:.78rem;color:rgba(255,255,255,.3);margin-bottom:1.8rem;line-height:1.6}
+.tlbl{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem;font-weight:500}
+.tgrd{display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin-bottom:1.5rem}
+.tchip{display:flex;align-items:center;gap:.5rem;padding:.6rem .8rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);cursor:pointer;transition:all .2s;user-select:none}
+.tchip:hover{border-color:rgba(201,168,76,.26);background:rgba(201,168,76,.06)}
+.tchip.picked{border-color:var(--gold);background:rgba(201,168,76,.1)}
+.tcb{width:15px;height:15px;border:1.5px solid rgba(255,255,255,.2);flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:all .2s;font-size:8px;color:transparent}
+.tchip.picked .tcb{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.tclbl{font-size:.74rem;color:rgba(255,255,255,.52);transition:color .2s}
+.tchip.picked .tclbl{color:#fff}
+.field{display:flex;flex-direction:column;gap:.38rem;margin-bottom:.9rem}
+.field label{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.36);font-weight:500}
+.field input,.field textarea,.field select{padding:.75rem 1rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);font-family:'DM Sans',sans-serif;font-size:.85rem;color:#fff;outline:none;transition:border-color .2s;width:100%}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold);background:rgba(255,255,255,.08)}
+.field input::placeholder,.field textarea::placeholder{color:rgba(255,255,255,.18)}
+.field textarea{resize:vertical;min-height:80px}
+.field select option{background:var(--navy-m);color:#fff}
+.fldrow{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.ctopic{display:flex;gap:.5rem;margin-bottom:1.3rem}
+.ctopic input{flex:1;padding:.62rem .9rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);font-family:'DM Sans',sans-serif;font-size:.8rem;color:#fff;outline:none;transition:border-color .2s}
+.ctopic input:focus{border-color:var(--gold)}
+.ctopic input::placeholder{color:rgba(255,255,255,.18)}
+.addbtn{background:rgba(201,168,76,.14);color:var(--gold);border:1px solid rgba(201,168,76,.22);padding:.62rem .9rem;font-family:'DM Sans',sans-serif;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;white-space:nowrap;transition:all .2s;font-weight:500}
+.addbtn:hover{background:rgba(201,168,76,.22)}
+.achips{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.1rem}
+.achip{display:flex;align-items:center;gap:.4rem;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.22);color:var(--gold);font-size:.68rem;padding:.2rem .6rem}
+.crm{cursor:pointer;opacity:.52;font-size:.9rem;line-height:1;transition:opacity .2s}
+.crm:hover{opacity:1}
+.subbtn{width:100%;background:var(--gold);color:var(--navy);border:none;padding:1rem;font-family:'DM Sans',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;font-weight:600;transition:all .2s;margin-top:.4rem}
+.subbtn:hover{background:#b8963e;transform:translateY(-1px)}
+.sucstate{display:none;text-align:center;padding:2rem 1rem}
+.sucicon{width:56px;height:56px;border-radius:50%;background:rgba(201,168,76,.14);border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;font-size:1.5rem}
+.suctit{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:500;color:#fff;margin-bottom:.5rem}
+.sucsub{font-size:.82rem;color:rgba(255,255,255,.36);line-height:1.7;font-weight:300}
+.sucsum{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin-top:1rem}
+.sschip{background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.2);color:var(--gold);font-size:.68rem;padding:.22rem .6rem}
+
+.ctabanner{background:var(--navy);padding:5rem 3rem;text-align:center;position:relative;overflow:hidden}
+.ctabanner::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.03) 1px,transparent 1px);background-size:50px 50px}
+.ctabanner h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:700;color:#fff;margin-bottom:1rem;position:relative}
+.ctabanner h2 em{font-style:italic;color:var(--gold)}
+.ctabanner p{font-size:1.05rem;color:rgba(255,255,255,.48);max-width:500px;margin:0 auto 2.5rem;font-weight:300;line-height:1.8;position:relative}
+footer{background:#060E1A;padding:3rem 3rem 2rem;border-top:1px solid rgba(201,168,76,.1)}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem}
+.fbrand{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:500;color:#fff}
+.fdesc{font-size:.82rem;color:rgba(255,255,255,.3);line-height:1.75;font-weight:300;margin-top:.75rem}
+.fcol h4{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:1rem}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.fcol a{font-size:.8rem;color:rgba(255,255,255,.3);text-decoration:none;transition:color .2s}
+.fcol a:hover{color:var(--gold)}
+.fbot{padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between}
+.fcp{font-size:.7rem;color:rgba(255,255,255,.18)}
+@media(max-width:900px){
+  nav{padding:1.1rem 1.5rem}
+  .nav-links{display:none}
+  .hamburger{display:block}
+  .hero{grid-template-columns:1fr;min-height:auto;padding:4rem 1.5rem}
+  .hvisual{display:none}
+  .twocol,.cgrid,.tgrid,.pgrid,.ei{grid-template-columns:1fr;gap:2.5rem}
+  .srow{grid-template-columns:repeat(2,1fr)}
+  .srow::before{display:none}
+  .section,.enquiry-section{padding:4rem 1.5rem}
+  .fgrid{grid-template-columns:1fr 1fr;gap:2rem}
+  footer{padding:2.5rem 1.5rem 1.5rem}
+  .fldrow,.tgrd{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nl" href="#">
+    <svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="21" fill="#1C3260" stroke="rgba(201,168,76,0.4)" stroke-width="1"/><path d="M10,44 Q10,32 22,30 Q34,32 34,44" fill="#0A1628"/><rect x="19" y="26" width="6" height="6" rx="1" fill="#e8c49a"/><ellipse cx="22" cy="20" rx="9" ry="10" fill="#e8c49a"/><ellipse cx="22" cy="11" rx="9" ry="5" fill="#1a1a1a"/><rect x="13" y="11" width="18" height="5" fill="#1a1a1a"/><rect x="13" y="11" width="3" height="9" rx="1" fill="#1a1a1a"/><rect x="28" y="11" width="3" height="9" rx="1" fill="#1a1a1a"/><rect x="14" y="19" width="7" height="5" rx="1" fill="none" stroke="#1a1a1a" stroke-width="1.5"/><rect x="23" y="19" width="7" height="5" rx="1" fill="none" stroke="#1a1a1a" stroke-width="1.5"/><line x1="21" y1="21.5" x2="23" y2="21.5" stroke="#1a1a1a" stroke-width="1.2"/><line x1="14" y1="21.5" x2="12" y2="21.5" stroke="#1a1a1a" stroke-width="1.2"/><line x1="30" y1="21.5" x2="32" y2="21.5" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="17.5" cy="21.5" r="1.2" fill="#3a2e28"/><circle cx="26.5" cy="21.5" r="1.2" fill="#3a2e28"/><path d="M19,25 Q22,27 25,25" fill="none" stroke="#c4906a" stroke-width="1" stroke-linecap="round"/><path d="M16,30 L19,28 L22,31 L25,28 L28,30 L30,44 L14,44 Z" fill="#f0f0f0"/><path d="M21,30 L22,28 L23,30 L22.5,36 Z" fill="#C9A84C"/></svg>
+    <div><div class="nl-name">Dr Saeed Lecture</div><div class="nl-sub">Anatomy Education</div></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#how">How it Works</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#enquiry">Request a Course</a></li>
+    <li><a href="#courses" class="ncta">Enrol Now</a></li>
+  </ul>
+  <button class="hamburger">☰</button>
+</nav>
+
+<section class="hero">
+  <div class="hglow"></div>
+  <div style="position:relative;z-index:1">
+    <div class="eyebrow">Expert Anatomy Education</div>
+    <h1>Master <em>Human<br>Anatomy</em><br>with Confidence</h1>
+    <p>Comprehensive, clinically-informed anatomy courses taught by Dr Saeed — designed for medical students, healthcare professionals, and serious learners worldwide.</p>
+    <div class="hbtns">
+      <button class="bg" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">Browse Courses</button>
+      <button class="bo" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Meet Dr Saeed</button>
+    </div>
+    <div class="hstats">
+      <div><div class="sn">2,400+</div><div class="sl">Students enrolled</div></div>
+      <div><div class="sn">12</div><div class="sl">Courses available</div></div>
+      <div><div class="sn">4.9★</div><div class="sl">Average rating</div></div>
+    </div>
+  </div>
+  <div class="hvisual">
+    <div class="hcard">
+      <div class="prow">
+        <div class="pavatar"><svg width="70" height="70" viewBox="0 0 70 70"><rect width="70" height="70" fill="#1C3260"/><path d="M8,70 Q8,52 35,48 Q62,52 62,70" fill="#0A1628"/><rect x="29" y="42" width="12" height="10" rx="2" fill="#e8c49a"/><ellipse cx="35" cy="33" rx="14" ry="16" fill="#e8c49a"/><ellipse cx="35" cy="18" rx="14" ry="8" fill="#1a1a1a"/><rect x="21" y="18" width="28" height="8" fill="#1a1a1a"/><rect x="21" y="18" width="4" height="14" rx="1" fill="#1a1a1a"/><rect x="45" y="18" width="4" height="14" rx="1" fill="#1a1a1a"/><rect x="22" y="30" width="11" height="8" rx="1.5" fill="none" stroke="#1a1a1a" stroke-width="2"/><rect x="37" y="30" width="11" height="8" rx="1.5" fill="none" stroke="#1a1a1a" stroke-width="2"/><line x1="33" y1="34" x2="37" y2="34" stroke="#1a1a1a" stroke-width="1.8"/><line x1="22" y1="34" x2="19" y2="34" stroke="#1a1a1a" stroke-width="1.8"/><line x1="48" y1="34" x2="51" y2="34" stroke="#1a1a1a" stroke-width="1.8"/><circle cx="27.5" cy="34" r="2" fill="#3a2e28"/><circle cx="42.5" cy="34" r="2" fill="#3a2e28"/><path d="M30,40 Q35,43 40,40" fill="none" stroke="#c4906a" stroke-width="1.5" stroke-linecap="round"/><path d="M24,48 L30,44 L35,49 L40,44 L46,48 L48,70 L22,70 Z" fill="#f5f5f5"/><path d="M33,48 L35,44 L37,48 L36.5,58 Z" fill="#C9A84C"/></svg></div>
+        <div><div class="pname">Dr Saeed</div><div class="ptitle">Anatomy Lecturer</div><div class="pbadge">MBBS · PhD Anatomy</div></div>
+      </div>
+      <div class="clist">
+        <div class="ci"><div class="cil"><div class="cdot"></div><div class="cname">Upper Limb Anatomy</div></div><div class="cbadge">New</div></div>
+        <div class="ci"><div class="cil"><div class="cdot"></div><div class="cname">Neuroanatomy Essentials</div></div><div class="cbadge">Popular</div></div>
+        <div class="ci"><div class="cil"><div class="cdot"></div><div class="cname">Thorax & Abdomen</div></div><div class="cbadge">Live</div></div>
+        <div class="ci"><div class="cil"><div class="cdot"></div><div class="cname">Clinical Anatomy Review</div></div><div class="cbadge">Enrol</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="section courses">
+  <div class="reveal"><div class="se">What We Offer</div><h2 class="st">Our <em>Anatomy</em> Courses</h2><p class="sb" style="max-width:560px">Structured, clinically-relevant anatomy courses covering every region of the human body.</p></div>
+  <div class="cgrid">
+    <div class="cc reveal rd1"><div class="ccn">01</div><div class="ccicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8 2 6 5 6 8C6 11 8 13 10 14V18H14V14C16 13 18 11 18 8C18 5 16 2 12 2Z" stroke="#0A1628" stroke-width="1.5"/><rect x="10" y="18" width="4" height="4" rx="1" stroke="#0A1628" stroke-width="1.5"/></svg></div><div class="cct">Neuroanatomy Essentials</div><div class="ccd">Master the central and peripheral nervous system with detailed, exam-focused content.</div><div class="ccm"><span>📚 24 Lectures</span><span>⏱ 18 hrs</span></div><a href="#pricing" class="ccl">Enrol Now</a></div>
+    <div class="cc reveal rd2"><div class="ccn">02</div><div class="ccicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M7 4C5 6 5 10 5 10C5 14 7 16 7 16" stroke="#0A1628" stroke-width="1.5" stroke-linecap="round"/><path d="M17 4C19 6 19 10 19 10C19 14 17 16 17 16" stroke="#0A1628" stroke-width="1.5" stroke-linecap="round"/><rect x="8" y="8" width="8" height="8" rx="2" stroke="#0A1628" stroke-width="1.5"/></svg></div><div class="cct">Thorax & Abdomen</div><div class="ccd">In-depth study of thoracic and abdominal viscera, vascular supply, and clinical correlations.</div><div class="ccm"><span>📚 30 Lectures</span><span>⏱ 22 hrs</span></div><a href="#pricing" class="ccl">Enrol Now</a></div>
+    <div class="cc reveal rd3"><div class="ccn">03</div><div class="ccicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="7" y="7" width="10" height="10" rx="2" stroke="#0A1628" stroke-width="1.5"/><path d="M6 8C4 9 4 12 4 15C4 15 6 16 6 16" stroke="#0A1628" stroke-width="1.5" stroke-linecap="round"/></svg></div><div class="cct">Upper Limb Anatomy</div><div class="ccd">Comprehensive coverage of bones, muscles, nerves, and vessels of the upper extremity.</div><div class="ccm"><span>📚 20 Lectures</span><span>⏱ 15 hrs</span></div><a href="#pricing" class="ccl">Enrol Now</a></div>
+    <div class="cc reveal rd1"><div class="ccn">04</div><div class="ccicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="#0A1628" stroke-width="1.5"/><path d="M6 20C6 17 8.5 15 12 15C15.5 15 18 17 18 20" stroke="#0A1628" stroke-width="1.5" stroke-linecap="round"/></svg></div><div class="cct">Head & Neck Anatomy</div><div class="ccd">Cranial nerves, facial muscles, neck triangles, and ENT clinical anatomy.</div><div class="ccm"><span>📚 28 Lectures</span><span>⏱ 20 hrs</span></div><a href="#pricing" class="ccl">Enrol Now</a></div>
+    <div class="cc reveal rd2"><div class="ccn">05</div><div class="ccicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 4L6 8L8 20H16L18 8L16 4H8Z" stroke="#0A1628" stroke-width="1.5" stroke-linejoin="round"/><line x1="8" y1="10" x2="16" y2="10" stroke="#0A1628" stroke-width="1.5"/></svg></div><div class="cct">Lower Limb Anatomy</div><div class="ccd">Complete lower limb anatomy with orthopaedic and neurological correlations.</div><div class="ccm"><span>📚 22 Lectures</span><span>⏱ 16 hrs</span></div><a href="#pricing" class="ccl">Enrol Now</a></div>
+    <div class="cc reveal rd3"><div class="ccn">06</div><div class="ccicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="#0A1628" stroke-width="1.5"/><line x1="8" y1="9" x2="16" y2="9" stroke="#0A1628" stroke-width="1.5" stroke-linecap="round"/><line x1="8" y1="12" x2="16" y2="12" stroke="#0A1628" stroke-width="1.5" stroke-linecap="round"/><line x1="8" y1="15" x2="12" y2="15" stroke="#0A1628" stroke-width="1.5" stroke-linecap="round"/></svg></div><div class="cct">Clinical Anatomy Review</div><div class="ccd">High-yield clinical anatomy topics for finals and postgraduate exams.</div><div class="ccm"><span>📚 35 Lectures</span><span>⏱ 25 hrs</span></div><a href="#pricing" class="ccl">Enrol Now</a></div>
+  </div>
+</section>
+
+<section id="about" class="section about">
+  <div class="twocol">
+    <div class="av reveal">
+      <div class="aac"></div>
+      <div class="avw">
+        <svg width="100%" height="100%" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="position:absolute;top:0;left:0"><rect width="400" height="500" fill="#122040"/><defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(201,168,76,0.05)" stroke-width="0.5"/></pattern></defs><rect width="400" height="500" fill="url(#g)"/><ellipse cx="200" cy="160" rx="65" ry="75" fill="#e8c49a"/><ellipse cx="200" cy="92" rx="65" ry="35" fill="#1a1a1a"/><rect x="135" y="92" width="130" height="40" fill="#1a1a1a"/><rect x="135" y="92" width="18" height="60" rx="5" fill="#1a1a1a"/><rect x="247" y="92" width="18" height="60" rx="5" fill="#1a1a1a"/><rect x="152" y="148" width="44" height="30" rx="5" fill="none" stroke="#1a1a1a" stroke-width="4"/><rect x="204" y="148" width="44" height="30" rx="5" fill="none" stroke="#1a1a1a" stroke-width="4"/><line x1="196" y1="163" x2="204" y2="163" stroke="#1a1a1a" stroke-width="3.5"/><line x1="152" y1="163" x2="140" y2="163" stroke="#1a1a1a" stroke-width="3.5"/><line x1="248" y1="163" x2="260" y2="163" stroke="#1a1a1a" stroke-width="3.5"/><circle cx="174" cy="163" r="7" fill="#3a2e28"/><circle cx="226" cy="163" r="7" fill="#3a2e28"/><circle cx="176" cy="161" r="2" fill="white"/><circle cx="228" cy="161" r="2" fill="white"/><path d="M180,188 Q200,200 220,188" fill="none" stroke="#c4906a" stroke-width="3" stroke-linecap="round"/><rect x="180" y="226" width="40" height="30" rx="5" fill="#e8c49a"/><path d="M80,500 L100,256 L160,240 L200,270 L240,240 L300,256 L320,500 Z" fill="#f5f5f5"/><path d="M160,240 L185,260 L200,270" fill="#e8e8e8"/><path d="M240,240 L215,260 L200,270" fill="#e8e8e8"/><path d="M193,260 L200,250 L207,260 L205,310 L195,310 Z" fill="#C9A84C"/><rect x="175" y="260" width="50" height="80" fill="#1C3260"/><path d="M145,270 Q130,310 155,330 Q175,345 200,330 Q225,315 245,330 Q265,345 265,310 Q265,290 250,270" fill="none" stroke="#888" stroke-width="4" stroke-linecap="round"/><circle cx="200" cy="332" r="12" fill="#888" stroke="#666" stroke-width="2"/><rect x="295" y="340" width="50" height="65" rx="3" fill="#C9A84C"/><rect x="298" y="343" width="44" height="59" rx="2" fill="#1C3260"/></svg>
+        <div class="aq"><p>"Anatomy is the foundation of all medicine. Understand it deeply, and everything else falls into place."</p><cite>— Dr Saeed</cite></div>
+      </div>
+    </div>
+    <div class="reveal rd1">
+      <div class="se">About the Lecturer</div>
+      <h2 class="st">Meet <em>Dr Saeed</em></h2>
+      <p class="sb">Dr Saeed is a specialist anatomy lecturer with over a decade of experience teaching medical and health science students. Known for making complex anatomical structures accessible, memorable, and clinically relevant.</p>
+      <p class="sb" style="margin-top:1rem">His teaching philosophy centres on visual learning, clinical correlation, and systematic revision — preparing students not just for exams, but for real clinical practice.</p>
+      <div class="creds">
+        <div class="cred"><div class="cricon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2L3 7L12 12L21 7L12 2Z" stroke="#0A1628" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 17L12 22L21 17" stroke="#0A1628" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 12L12 17L21 12" stroke="#0A1628" stroke-width="1.5" stroke-linejoin="round"/></svg></div><div><strong>MBBS & PhD in Anatomy</strong><span>Medical degree with doctoral specialisation in human anatomy</span></div></div>
+        <div class="cred"><div class="cricon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0A1628" stroke-width="1.5"/><path d="M12 7V12L15 15" stroke="#0A1628" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><strong>10+ Years Teaching Experience</strong><span>Undergraduate, postgraduate, and professional education</span></div></div>
+        <div class="cred"><div class="cricon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M17 21V19C17 17.9 16.1 17 15 17H9C7.9 17 7 17.9 7 19V21" stroke="#0A1628" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="11" r="4" stroke="#0A1628" stroke-width="1.5"/></svg></div><div><strong>2,400+ Students Taught</strong><span>Across online platforms, universities, and training programmes</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="section how">
+  <div style="text-align:center;max-width:600px;margin:0 auto" class="reveal">
+    <div class="se" style="justify-content:center">The Process</div>
+    <h2 class="st" style="color:#fff">How It <em>Works</em></h2>
+    <p class="sb" style="color:rgba(255,255,255,.42)">A clear, structured learning journey from enrolment to exam day.</p>
+  </div>
+  <div class="srow">
+    <div class="sc reveal rd1"><div class="scir"><div class="snum">I</div></div><div class="stit">Choose a Course</div><div class="sdesc">Browse our library and select the anatomy region most relevant to your studies.</div></div>
+    <div class="sc reveal rd2"><div class="scir"><div class="snum">II</div></div><div class="stit">Enrol & Access</div><div class="sdesc">Instant access to all lectures, diagrams, and materials. Learn at your own pace.</div></div>
+    <div class="sc reveal rd3"><div class="scir"><div class="snum">III</div></div><div class="stit">Learn Systematically</div><div class="sdesc">Follow Dr Saeed's structured teaching from gross anatomy to clinical application.</div></div>
+    <div class="sc reveal rd3"><div class="scir"><div class="snum">IV</div></div><div class="stit">Revise & Excel</div><div class="sdesc">Use integrated quizzes and revision videos to consolidate knowledge for exams.</div></div>
+  </div>
+</section>
+
+<section class="section test">
+  <div style="text-align:center;max-width:600px;margin:0 auto" class="reveal">
+    <div class="se" style="justify-content:center">Student Reviews</div>
+    <h2 class="st">What Students <em>Say</em></h2>
+  </div>
+  <div class="tgrid">
+    <div class="tc reveal rd1"><div class="stars">★★★★★</div><div class="ttxt">Dr Saeed's neuroanatomy course is absolutely incredible. I struggled with this topic for months until I found these lectures. The clinical correlations make everything click.</div><div class="tau"><div class="tav">S</div><div><div class="tnm">Sarah M.</div><div class="trl">3rd Year Medical Student</div></div></div></div>
+    <div class="tc reveal rd2"><div class="stars">★★★★★</div><div class="ttxt">The best anatomy teaching I've encountered — more clear and clinically relevant than anything from my university. Worth every penny for exam prep.</div><div class="tau"><div class="tav">J</div><div><div class="tnm">James T.</div><div class="trl">Final Year MBBS</div></div></div></div>
+    <div class="tc reveal rd3"><div class="stars">★★★★★</div><div class="ttxt">As a physiotherapy student the upper limb course was exactly what I needed. Detailed, systematic, and beautifully explained. Highly recommend.</div><div class="tau"><div class="tav">A</div><div><div class="tnm">Aisha K.</div><div class="trl">Physiotherapy Student</div></div></div></div>
+  </div>
+</section>
+
+<section id="pricing" class="section pricing">
+  <div style="text-align:center;max-width:580px;margin:0 auto" class="reveal">
+    <div class="se" style="justify-content:center">Enrolment Options</div>
+    <h2 class="st">Simple, Clear <em>Pricing</em></h2>
+    <p class="sb">Choose the plan that suits your learning goals.</p>
+  </div>
+  <div class="pgrid">
+    <div class="pc reveal rd1"><div class="ptier">Single Course</div><div class="pname">Individual</div><div class="pamt">$49</div><div class="pper">per course · lifetime access</div><div class="pfeats"><div class="pf">Full course video lectures</div><div class="pf">Downloadable summary notes</div><div class="pf">Quiz & self-assessment tools</div><div class="pf">Certificate of completion</div></div><button class="bn">Get Started</button></div>
+    <div class="pc feat reveal rd2"><div class="ptier">Best Value</div><div class="pname">Full Library</div><div class="pamt">$149</div><div class="pper">per year · all courses included</div><div class="pfeats"><div class="pf">Access to all 12 courses</div><div class="pf">New course releases included</div><div class="pf">Live Q&A sessions monthly</div><div class="pf">Priority email support</div><div class="pf">Downloadable notes & diagrams</div></div><button class="bgf">Enrol Now</button></div>
+    <div class="pc reveal rd3"><div class="ptier">Institutions</div><div class="pname">Group Access</div><div class="pamt">POA</div><div class="pper">custom pricing · team licences</div><div class="pfeats"><div class="pf">Full library for teams</div><div class="pf">Admin dashboard & reporting</div><div class="pf">Custom curriculum support</div><div class="pf">Dedicated account manager</div></div><button class="bn">Contact Us</button></div>
+  </div>
+</section>
+
+<!-- TEACHING ENQUIRY -->
+<section id="enquiry" class="enquiry-section">
+  <div class="ei">
+    <div class="reveal">
+      <div class="eeye">Shape the Curriculum</div>
+      <h2 class="etit">What should Dr Saeed<br>teach <em>next?</em></h2>
+      <p class="ebod">Your learning matters. Tell us which anatomy topics you want covered next — your suggestions directly influence the course roadmap. The most-requested topics get built first.</p>
+      <div class="plbl">Most requested so far</div>
+      <div class="ptags">
+        <div class="ptag" onclick="togglePop(this,'Embryology')">Embryology</div>
+        <div class="ptag" onclick="togglePop(this,'Pelvis &amp; Perineum')">Pelvis &amp; Perineum</div>
+        <div class="ptag" onclick="togglePop(this,'Histology')">Histology</div>
+        <div class="ptag" onclick="togglePop(this,'Radiology Anatomy')">Radiology Anatomy</div>
+        <div class="ptag" onclick="togglePop(this,'Back &amp; Spine')">Back &amp; Spine</div>
+        <div class="ptag" onclick="togglePop(this,'Surface Anatomy')">Surface Anatomy</div>
+      </div>
+      <div class="srow2">
+        <div><div class="spn">340+</div><div class="spl">Course requests</div></div>
+        <div><div class="spn">12</div><div class="spl">Topics in pipeline</div></div>
+        <div><div class="spn">3</div><div class="spl">Launching soon</div></div>
+      </div>
+      <div class="vbw reveal rd1">
+        <div class="vbl">Community vote results</div>
+        <div id="voteBars"></div>
+      </div>
+    </div>
+    <div class="efc reveal rd1">
+      <div id="formState">
+        <div class="ftit">Teaching Enquiry</div>
+        <div class="fsub">Select the topics you'd like Dr Saeed to cover next, add your own ideas, and leave your details so we can follow up.</div>
+        <div class="tlbl">Vote for your top topics</div>
+        <div class="tgrd" id="topicsGrid">
+          <div class="tchip" onclick="toggleTopic(this,'Embryology')"><div class="tcb">&#10003;</div><div class="tclbl">Embryology</div></div>
+          <div class="tchip" onclick="toggleTopic(this,'Pelvis &amp; Perineum')"><div class="tcb">&#10003;</div><div class="tclbl">Pelvis &amp; Perineum</div></div>
+          <div class="tchip" onclick="toggleTopic(this,'Histology')"><div class="tcb">&#10003;</div><div class="tclbl">Histology</div></div>
+          <div class="tchip" onclick="toggleTopic(this,'Radiology Anatomy')"><div class="tcb">&#10003;</div><div class="tclbl">Radiology Anatomy</div></div>
+          <div class="tchip" onclick="toggleTopic(this,'Back &amp; Spine')"><div class="tcb">&#10003;</div><div class="tclbl">Back &amp; Spine</div></div>
+          <div class="tchip" onclick="toggleTopic(this,'Surface Anatomy')"><div class="tcb">&#10003;</div><div class="tclbl">Surface Anatomy</div></div>
+          <div class="tchip" onclick="toggleTopic(this,'Surgical Anatomy')"><div class="tcb">&#10003;</div><div class="tclbl">Surgical Anatomy</div></div>
+          <div class="tchip" onclick="toggleTopic(this,'Anatomy for Nurses')"><div class="tcb">&#10003;</div><div class="tclbl">Anatomy for Nurses</div></div>
+        </div>
+        <div class="tlbl">Suggest your own topic</div>
+        <div class="ctopic">
+          <input type="text" id="customInput" placeholder="e.g. Cardiac anatomy in detail...">
+          <button class="addbtn" onclick="addCustom()">+ Add</button>
+        </div>
+        <div class="achips" id="addedChips"></div>
+        <div class="fldrow">
+          <div class="field"><label>Your Name</label><input type="text" id="fname" placeholder="Dr / Mr / Ms..."></div>
+          <div class="field"><label>Email</label><input type="email" id="femail" placeholder="you@example.com"></div>
+        </div>
+        <div class="field"><label>Your Background</label>
+          <select id="fbg"><option value="" disabled selected>Select your role...</option><option>Medical Student (Preclinical)</option><option>Medical Student (Clinical)</option><option>Postgraduate / Resident</option><option>Nursing / Allied Health Student</option><option>Qualified Healthcare Professional</option><option>Other</option></select>
+        </div>
+        <div class="field"><label>Anything else Dr Saeed should know?</label><textarea id="fmsg" placeholder="Tell us more about your learning needs, exam timeline, or specific topics..."></textarea></div>
+        <button class="subbtn" onclick="submitForm()">Submit My Course Request &#8594;</button>
+      </div>
+      <div class="sucstate" id="successState">
+        <div class="sucicon">&#127891;</div>
+        <div class="suctit">Thank you!</div>
+        <div class="sucsub">Your course request has been received. Dr Saeed personally reviews every suggestion — your input shapes what gets built next.</div>
+        <div class="sucsum" id="selectedSummary"></div>
+        <div class="sucsub" style="margin-top:1rem;font-size:.75rem">We'll email you as soon as your requested course is ready.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ctabanner">
+  <h2>Ready to <em>Master</em><br>Human Anatomy?</h2>
+  <p>Join over 2,400 students who have transformed their anatomical understanding with Dr Saeed's expert-led courses.</p>
+  <button class="bg" style="position:relative" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">Browse All Courses</button>
+</div>
+
+<footer>
+  <div class="fgrid">
+    <div><div class="fbrand">Dr Saeed Lecture</div><div class="fdesc">Expert anatomy education for medical students, healthcare professionals, and serious learners worldwide.</div></div>
+    <div class="fcol"><h4>Courses</h4><ul><li><a href="#">Neuroanatomy</a></li><li><a href="#">Thorax &amp; Abdomen</a></li><li><a href="#">Upper Limb</a></li><li><a href="#">Head &amp; Neck</a></li><li><a href="#">Lower Limb</a></li><li><a href="#">Clinical Review</a></li></ul></div>
+    <div class="fcol"><h4>About</h4><ul><li><a href="#">Meet Dr Saeed</a></li><li><a href="#">Teaching Philosophy</a></li><li><a href="#">Student Reviews</a></li><li><a href="#">Blog</a></li></ul></div>
+    <div class="fcol"><h4>Support</h4><ul><li><a href="#pricing">Pricing</a></li><li><a href="#enquiry">Request a Course</a></li><li><a href="#">Contact Us</a></li><li><a href="#">FAQ</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="fbot"><div class="fcp">&#169; 2025 Dr Saeed Lecture. All rights reserved.</div><div class="fcp">Built for medical education excellence.</div></div>
+</footer>
+
+<script>
+let selTopics=new Set(),custTopics=[];
+const vd=[{name:'Embryology',pct:72},{name:'Pelvis & Perineum',pct:58},{name:'Radiology Anatomy',pct:51},{name:'Histology',pct:44},{name:'Back & Spine',pct:39},{name:'Surgical Anatomy',pct:31}];
+const bel=document.getElementById('voteBars');
+vd.forEach(v=>{const r=document.createElement('div');r.className='vr';r.innerHTML=`<div class="vrn">${v.name}</div><div class="vrbw"><div class="vrb" data-p="${v.pct}" style="width:0%"></div></div><div class="vrp">${v.pct}%</div>`;bel.appendChild(r);});
+setTimeout(()=>document.querySelectorAll('.vrb').forEach(b=>b.style.width=b.dataset.p+'%'),500);
+function toggleTopic(el,n){el.classList.toggle('picked');el.classList.contains('picked')?selTopics.add(n):selTopics.delete(n);}
+function togglePop(el,n){el.classList.toggle('sel');document.querySelectorAll('.tchip').forEach(c=>{if(c.querySelector('.tclbl').textContent===n){if(el.classList.contains('sel')){c.classList.add('picked');selTopics.add(n);}else{c.classList.remove('picked');selTopics.delete(n);}}});}
+function addCustom(){const i=document.getElementById('customInput');const v=i.value.trim();if(!v||custTopics.includes(v)){i.focus();return;}custTopics.push(v);selTopics.add(v);renderChips();i.value='';i.focus();}
+document.getElementById('customInput').addEventListener('keydown',e=>{if(e.key==='Enter')addCustom();});
+function removeCustom(v){custTopics=custTopics.filter(t=>t!==v);selTopics.delete(v);renderChips();}
+function renderChips(){document.getElementById('addedChips').innerHTML=custTopics.map(t=>`<div class="achip">${t}<span class="crm" onclick="removeCustom('${t.replace(/'/g,"\\'")}')">&#215;</span></div>`).join('');}
+function submitForm(){
+  const em=document.getElementById('femail').value;
+  if(!em||!em.includes('@')){document.getElementById('femail').style.borderColor='#e53935';document.getElementById('femail').focus();setTimeout(()=>document.getElementById('femail').style.borderColor='',1500);return;}
+  if(selTopics.size===0){document.getElementById('topicsGrid').style.outline='1px solid rgba(201,168,76,0.5)';setTimeout(()=>document.getElementById('topicsGrid').style.outline='',1500);return;}
+  document.getElementById('formState').style.display='none';
+  document.getElementById('successState').style.display='block';
+  document.getElementById('selectedSummary').innerHTML=[...selTopics].map(t=>`<div class="sschip">${t}</div>`).join('');
+  vd.forEach(v=>{if(selTopics.has(v.name))v.pct=Math.min(99,v.pct+Math.floor(Math.random()*4+2));});
+  document.querySelectorAll('.vr').forEach(row=>{const nm=row.querySelector('.vrn').textContent;const m=vd.find(v=>v.name===nm);if(m){row.querySelector('.vrb').style.width=m.pct+'%';row.querySelector('.vrp').textContent=m.pct+'%';}});
+}
+const revEls=document.querySelectorAll('.reveal');
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');}),{threshold:.08});
+revEls.forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
